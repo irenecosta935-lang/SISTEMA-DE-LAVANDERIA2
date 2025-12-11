@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Lavanderia - Cálculo de Serviços</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Lavanderia - Sistema de Cobrança</h1>
+
+    <div class="card">
+        <label>Tipo da Peça:</label>
+        <select id="tipoPeca">
+            <option value="camisa">Camisa</option>
+            <option value="calca">Calça</option>
+            <option value="toalha">Toalha</option>
+            <option value="delicada">Roupa Delicada</option>
+        </select>
+
+        <label>Serviço:</label>
+        <select id="servico">
+            <option value="lavar">Lavar</option>
+            <option value="secar">Secar</option>
+            <option value="passar">Passar</option>
+            <option value="pacote">Pacote Completo</option>
+        </select>
+
+        <button onclick="adicionarPeca()">Adicionar Peça</button>
+    </div>
+
+    <h2>Peças Adicionadas:</h2>
+    <ul id="listaPecas"></ul>
+
+    <button onclick="calcularTotal()">Calcular Total</button>
+
+    <h2 id="valorTotal">R$ 0,00</h2>
+
+    <script src="script.js"></script>
+</body>
+</html>
